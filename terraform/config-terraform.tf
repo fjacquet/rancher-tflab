@@ -13,11 +13,11 @@ terraform {
     }
     k8s = {
       source  = "banzaicloud/k8s"
-      version = "0.8.2"
+      version = "0.9.1"
     }
     local = {
       source  = "hashicorp/local"
-      version = "2.0.0"
+      version = "2.9.1"
     }
     rancher2 = {
       source  = "rancher/rancher2"
@@ -25,7 +25,7 @@ terraform {
     }
     rke = {
       source  = "rancher/rke"
-      version = "1.1.5"
+      version = "1.7.5"
     }
   }
   required_version = ">= 0.13"
