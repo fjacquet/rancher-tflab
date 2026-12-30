@@ -9,7 +9,7 @@ terraform {
   required_providers {
     helm = {
       source  = "hashicorp/helm"
-      version = "1.3.2"
+      version = "3.3.0"
     }
     k8s = {
       source  = "banzaicloud/k8s"
